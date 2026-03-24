@@ -1,0 +1,43 @@
+body {
+    background-color: aqua;
+
+
+
+}
+.intro { 
+      text-align: center;
+      text-decoration: none;
+      font-size: 100px;
+}
+#para1 {
+    font-size: 40px;
+    text-align: center;
+    text-decoration: none;
+}
+ 
+.navbar {
+    
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    font-size : 30px;
+    gap: 20px;
+    
+}
+.navbar a {
+    text-decoration: none;
+    color: blue;
+    padding: 10px 20px;
+    border-radius: 4px;
+    
+}
+
+
+
+
+
+h2 {
+    margin: 50px;
+    font-size: xx-large;
+}
+
